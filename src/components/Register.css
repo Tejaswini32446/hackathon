@@ -1,0 +1,35 @@
+.reg-bg {
+  background: #3b6bbf;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.reg-box {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  width: 420px;
+}
+
+.reg-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.reg-box button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #3b6bbf;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}

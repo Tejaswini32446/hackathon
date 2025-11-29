@@ -1,13 +1,75 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.side-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  background: white;
+  border: 1px solid #cfd9ea;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.side-btn:hover {
+  background: #d9e8ff;
+}
+
+.badge {
+  float: right;
+  background: #d62828;
+  padding: 3px 8px;
+  border-radius: 20px;
+  color: white;
+  font-size: 12px;
+}
+
+/* Login / Signup Styles */
+.login-bg {
+  background: url('https://images.unsplash.com/photo-1581093448799-65d9f8a1f2d7?auto=format') rgba(0,0,0,0.5);
+  background-size: cover;
+  background-blend-mode: overlay;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-box {
+  width: 380px;
+  background: rgba(255,255,255,0.9);
+  padding: 35px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.login-input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #005bbb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 15px;
+}
+
+.link {
+  color: #005bbb;
+  cursor: pointer;
+}
+.error-text {
+  color: red;
+  font-size: 14px;
 }
